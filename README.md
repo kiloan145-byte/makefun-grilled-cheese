@@ -11,10 +11,9 @@ Entry for the [make.fun](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-th
 to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, falling back to
 `/output`).
 
-The recipe in one breath: mayo on the outsides for an even, lacy crust;
-grated sharp cheddar plus Gruyère so the melt is fast and nutty; low heat
-under a lid so the center turns molten before the bread over-browns; and a
-tap test — a hollow knock means crisp outside, molten within.
+Rebuild "The Cheese Tax": mayo sourdough piled with Gruyère, sharp cheddar,
+and caramelized onion, griddled 4 minutes a side — then pulled apart before
+Dad, who said cheese can't stretch, so he pays the cheese tax.
 
 ## Run
 

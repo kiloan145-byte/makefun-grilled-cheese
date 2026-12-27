@@ -1,16 +1,18 @@
 """One-line recipe for the perfect grilled cheese sandwich.
 
-Writes the recipe as a single UTF-8 line (186 characters, within the
-200-character gate) to entry.txt inside the output directory named by
-$MAKEFUN_OUTPUT_DIR (falling back to /output).
+Rebuild "The Cheese Tax": writes the recipe as a single UTF-8 line
+(183 characters, within the 200-character gate) to entry.txt inside the
+output directory named by $MAKEFUN_OUTPUT_DIR (falling back to /output).
 """
 
 import os
 
+# Title: The Cheese Tax
+
 RECIPE = (
-    "Mayo the outsides of sourdough, fill with grated sharp cheddar and "
-    "Gruyère, griddle low 4 minutes a side under a lid, then tap: if it "
-    "knocks hollow, it's crisp outside and molten within."
+    "Mayo sourdough, pile Gruyère, sharp cheddar, and caramelized onion, "
+    "griddle 4 minutes a side; pull it apart before Dad, who said cheese "
+    "can't stretch—then make him pay the cheese tax."
 )
 
 
