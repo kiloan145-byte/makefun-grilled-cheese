@@ -11,9 +11,9 @@ Entry for the [make.fun](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-th
 to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, falling back to
 `/output`).
 
-Rebuild "The Cheese Tax": mayo sourdough piled with Gruyère, sharp cheddar,
-and caramelized onion, griddled 4 minutes a side — then pulled apart before
-Dad, who said cheese can't stretch, so he pays the cheese tax.
+Rebuild "The Cheese Tax": mayo 2 sourdough slices, stack 60g cheddar and
+40g Gruyère, griddle at 150°C for 90 seconds a side, then pull a 30cm strand
+until it snaps onto Rudi's chin over his signed note: taxed.
 
 ## Run
 
